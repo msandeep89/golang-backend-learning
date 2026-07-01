@@ -1,0 +1,23 @@
+# Binaries
+*.exe
+*.out
+*.bin
+bin/
+
+# Go build cache
+/vendor/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Test coverage
+coverage.out
+coverage.html
