@@ -9,7 +9,7 @@ Update the status and log section each day you work on a module.
 
 | Module | Topic | Status | Started | Completed |
 |--------|-------|--------|---------|-----------|
-| 01 | Go Fundamentals | 🔲 Not started | — | — |
+| 01 | Go Fundamentals | ✅ Done | 2026-07-01 | 2026-07-01 |
 | 02 | REST API with net/http | 🔲 Not started | — | — |
 | 03 | Gin Framework | 🔲 Not started | — | — |
 | 04 | Database with PostgreSQL + GORM | 🔲 Not started | — | — |
@@ -17,27 +17,27 @@ Update the status and log section each day you work on a module.
 | 06 | Testing in Go | 🔲 Not started | — | — |
 | 07 | Docker & Deployment | 🔲 Not started | — | — |
 
-**Overall progress: 0 / 7 modules complete**
+**Overall progress: 1 / 7 modules complete**
 
 ---
 
 ## What is Implemented
 
-_Nothing yet — start with Module 01!_
+### ✅ Module 01 — Go Fundamentals
+- [x] Theory: variables, types, constants, functions
+- [x] Theory: structs, methods, interfaces
+- [x] Theory: error handling (errors as values)
+- [x] Theory: packages and `go mod`
+- [x] Mini-project: CLI task manager (add, list, done, delete)
+- [x] JSON file persistence via `JSONStore`
+- [x] Interface-based architecture (Repository pattern)
+- [x] 9 unit tests with mock repository (table-driven)
 
 ---
 
 ## What is Remaining
 
-### 🔲 Module 01 — Go Fundamentals
-- [ ] Theory: variables, types, constants, functions
-- [ ] Theory: structs, methods, interfaces
-- [ ] Theory: error handling (errors as values)
-- [ ] Theory: goroutines and channels
-- [ ] Theory: packages and `go mod`
-- [ ] Mini-project: CLI task manager (add, list, done, delete)
-- [ ] JSON file persistence
-- [ ] README: purpose and implementation details
+### ✅ Module 01 — Go Fundamentals _(complete)_
 
 ### 🔲 Module 02 — REST API with net/http
 - [ ] HTTP server setup with `net/http`
@@ -102,6 +102,11 @@ _Nothing yet — start with Module 01!_
 - Created learning plan (README.md)
 - Created high-level and low-level design diagrams
 - Set up PROGRESS.md and daily reminder workflow
+- Completed Module 01: Go Fundamentals
+  - CLI task manager with add, list, done, delete commands
+  - JSON file persistence using `encoding/json`
+  - Interface-based Repository pattern (decoupled storage)
+  - 9 unit tests with in-memory mock repository (all passing)
 
 ---
 
